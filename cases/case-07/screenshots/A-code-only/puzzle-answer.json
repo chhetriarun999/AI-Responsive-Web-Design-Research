@@ -1,0 +1,4 @@
+{
+  "answer": "Lamps: L1: Violet | L2: Red | L3: Amber | L4: Cyan \u00b7 Final states: J1 straight, J2 straight, J3 crossed, J4 crossed, J5 straight",
+  "trace": "Arrival order: Cyan (0.98 s) \u2192 Amber (1.23 s) \u2192 Red (1.48 s) \u2192 Violet (1.73 s)"
+}

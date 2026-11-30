@@ -1,0 +1,3 @@
+condition,known_defects,detected,repaired,confirmed_false_positives,potential_risk_categories,checks_passed,checks_total,manual_corrections
+A-code-only,1,1,1,0,2,36,36,0
+B-code-plus-screenshots,1,1,1,0,2,36,36,0

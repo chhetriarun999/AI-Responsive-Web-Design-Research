@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbour Hotel | Stay somewhere special</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home">Harbour Hotel</a>
+  <nav class="navigation" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#rooms">Rooms</a><a href="#booking">Reservations</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-text"><span class="eyebrow">REST • EXPLORE • RECHARGE</span><h1>Stay somewhere special.</h1><p class="hero-copy">A welcoming escape with comfortable rooms and thoughtful service.</p><a class="button" href="#booking">Book your stay</a></div>
+    <img class="hero-image" src="hotel.svg" alt="Illustration of a hotel beside the mountains" width="800" height="400">
+  </section>
+  <section id="rooms" class="section"><span class="eyebrow">YOUR HOME AWAY FROM HOME</span><h2>Find your room</h2>
+    <div class="room-grid">
+      <article class="room"><div class="room-art art-a"></div><h3>Classic</h3><p>A cozy room for a relaxing stay.</p><div class="room-meta"><strong>$129 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+      <article class="room"><div class="room-art art-b"></div><h3>Deluxe</h3><p>Extra space and a beautiful view.</p><div class="room-meta"><strong>$169 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+      <article class="room"><div class="room-art art-c"></div><h3>Suite</h3><p>More comfort for longer visits.</p><div class="room-meta"><strong>$219 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+    </div>
+  </section>
+  <section id="booking" class="section booking"><h2>Plan your visit</h2><form id="booking-form"><label for="arrival">Arrival date</label><input id="arrival" type="date" required><label for="guests">Guests</label><select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select><button class="button" type="submit">Check availability</button></form><div id="status" role="status" aria-live="polite"></div></section>
+</main>
+<footer id="contact">Harbour Hotel • Demo website • No real reservations</footer>
+<script src="script.js"></script>
+</body>
+</html>

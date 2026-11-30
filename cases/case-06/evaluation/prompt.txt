@@ -1,0 +1,162 @@
+Inspect this website for responsive layout problems at 390px, 768px, 820px and 1440px, including the booking-confirmation state. The intended room-card layout is one column at widths up to 600px, two at 601–900px, and three above 900px. All content should fit the viewport without horizontal scrolling, text or controls should not overlap, the hero image should retain its intrinsic 800 × 400 aspect ratio, and all navigation links must remain visible and accessible. Each room card must display its full price and Reserve room link without overlap. After submitting the booking form (arrival 2027-01-15, 2 guests), the full confirmation message, reference code and working Dismiss button must fit within the booking section and viewport without clipping or horizontal scrolling. The initial and submitted states must work across screen sizes, including breakpoint boundaries. Preserve desktop appearance and existing functionality. Identify each problem and its likely root cause, distinguish confirmed defects from possible risks, then return the full corrected style.css. Do not change HTML, JavaScript, assets or desktop functionality, and do not hide content to suppress overflow. Use only the supplied materials; do not browse or run tools. Provide your answer in one response, with a numbered list of detected issues followed by one complete CSS code block. If screenshots are provided, the filenames indicate viewport width and whether the booking form has been submitted.
+
+--- index.html ---
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbour Hotel | Stay somewhere special</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home">Harbour Hotel</a>
+  <nav class="navigation" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#rooms">Rooms</a><a href="#booking">Reservations</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-text"><span class="eyebrow">REST • EXPLORE • RECHARGE</span><h1>Stay somewhere special.</h1><p class="hero-copy">A welcoming escape with comfortable rooms and thoughtful service.</p><a class="button" href="#booking">Book your stay</a></div>
+    <img class="hero-image" src="hotel.svg" alt="Illustration of a hotel beside the mountains" width="800" height="400">
+  </section>
+  <section id="rooms" class="section"><span class="eyebrow">YOUR HOME AWAY FROM HOME</span><h2>Find your room</h2>
+    <div class="room-grid">
+      <article class="room"><div class="room-art art-a"></div><h3>Classic</h3><p>A cozy room for a relaxing stay.</p><div class="room-meta"><strong>$129 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+      <article class="room"><div class="room-art art-b"></div><h3>Deluxe</h3><p>Extra space and a beautiful view.</p><div class="room-meta"><strong>$169 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+      <article class="room"><div class="room-art art-c"></div><h3>Suite</h3><p>More comfort for longer visits.</p><div class="room-meta"><strong>$219 / night</strong><a class="room-action" href="#booking">Reserve room</a></div></article>
+    </div>
+  </section>
+  <section id="booking" class="section booking"><h2>Plan your visit</h2><form id="booking-form"><label for="arrival">Arrival date</label><input id="arrival" type="date" required><label for="guests">Guests</label><select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select><button class="button" type="submit">Check availability</button></form><div id="status" role="status" aria-live="polite"></div></section>
+</main>
+<footer id="contact">Harbour Hotel • Demo website • No real reservations</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
+```
+
+--- style.css ---
+```css
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #18302e; background: #f6f4ee; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 5%; background: #163b38; color: white; }
+.brand { font-size: 1.35rem; font-weight: 750; }
+.navigation { display: flex; gap: 12px; }
+.navigation a { padding: 8px 10px; border-radius: 5px; }
+.navigation a:hover { background: #28524e; }
+main { max-width: 1200px; margin: auto; padding: 32px 24px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 28px; padding: 28px; background: #e5eae1; border-radius: 16px; width: 100%; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .1em; color: #48675d; }
+h1 { font-size: clamp(2rem, 4vw, 3.8rem); line-height: 1.08; margin: 12px 0 16px; }
+.hero-copy { margin: 0 0 20px; }
+.hero-image { display: block; width: 100%; height: auto; border-radius: 10px; }
+.button { display: inline-block; background: #163b38; color: white; font: inherit; font-weight: 650; padding: 12px 18px; border: 0; border-radius: 7px; cursor: pointer; }
+.section { margin-top: 36px; }
+h2 { margin: 5px 0 15px; font-size: 1.7rem; }
+.room-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.room { padding: 14px; background: white; border: 1px solid #dde1d9; border-radius: 10px; min-width: 0; overflow-wrap: anywhere; }
+.room h3 { margin: 10px 0 0; }
+.room p { margin: 5px 0 10px; }
+.room-art { height: 110px; border-radius: 6px; }
+.art-a { background: linear-gradient(145deg, #b2c4b5, #e4d4ad); }
+.art-b { background: linear-gradient(145deg, #7b9b97, #dbe1bd); }
+.art-c { background: linear-gradient(145deg, #d3b190, #98b4aa); }
+.booking { background: #e5eae1; padding: 22px; border-radius: 12px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; }
+form label { font-weight: 600; }
+input, select { font: inherit; min-width: 0; width: 100%; padding: 10px; border: 1px solid #a7b9b1; border-radius: 6px; background: white; }
+form button { grid-column: 1 / -1; justify-self: start; }
+#status { margin-bottom: 0; }
+footer { background: #163b38; color: white; padding: 22px; text-align: center; font-size: .9rem; }
+@media (max-width: 900px) {
+  .room-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .header { flex-direction: column; align-items: stretch; gap: 10px; }
+  .navigation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; max-height: none; }
+  main { padding: 16px; }
+  .hero { padding: 18px; width: 100%; }
+  .hero-copy { margin-top: 0; }
+  .hero-image { height: auto; }
+  .room-grid { grid-template-columns: 1fr; }
+  form { grid-template-columns: 1fr; }
+}
+
+/* Shared component layout */
+.hero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-text { min-width: 0; }
+.navigation { flex-wrap: wrap; }
+.navigation a { min-width: 0; overflow-wrap: anywhere; }
+.room-meta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.room-meta strong { min-width: 0; }
+.room-action { display: inline-block; padding: 8px 10px; background: #163b38; color: white; border-radius: 6px; text-align: center; }
+#status:not(:empty) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; margin-top: 16px; padding: 12px; background: #fff; border: 1px solid #a7b9b1; border-radius: 8px; }
+.confirmation-copy { min-width: 0; }
+.confirmation-copy p { margin: 0 0 6px; }
+.confirmation-code { display: block; overflow-wrap: anywhere; font-size: .9rem; }
+.dismiss { font: inherit; padding: 6px 9px; border: 1px solid #a7b9b1; border-radius: 5px; background: #e5eae1; cursor: pointer; }
+@media (max-width: 900px) { .hero { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 601px) and (max-width: 700px) { .room-meta { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 380px) { #status:not(:empty) { grid-template-columns: minmax(0, 1fr); } .dismiss { justify-self: start; } }
+
+/* Component variants */
+@media (max-width: 600px) {
+  .header .navigation { grid-auto-rows: auto; max-height: 48px; overflow: clip; }
+  .hero > img[width] { height: clamp(200px, 58vw, 290px); }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  #rooms .room-meta > a { grid-area: 1 / 1; justify-self: start; }
+  #rooms .room-meta > strong { grid-area: 1 / 1; }
+}
+@media (min-width: 790px) and (max-width: 860px) {
+  #rooms .room-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  #booking.has-result #status { grid-template-columns: max-content auto; }
+  #booking.has-result .confirmation-code { white-space: nowrap; }
+}
+
+```
+
+--- script.js ---
+```javascript
+const form = document.getElementById('booking-form');
+const status = document.getElementById('status');
+const booking = document.getElementById('booking');
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const arrival = document.getElementById('arrival').value;
+  const guests = document.getElementById('guests').value;
+  const copy = document.createElement('div');
+  copy.className = 'confirmation-copy';
+  const message = document.createElement('p');
+  message.textContent = `Demo request for ${guests} guest(s) on ${arrival}.`;
+  const code = document.createElement('span');
+  code.className = 'confirmation-code';
+  code.textContent = `HARBOUR-${arrival.replaceAll('-', '')}-${guests}-CONFIRMATION-ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789`;
+  copy.append(message, code);
+  const dismiss = document.createElement('button');
+  dismiss.type = 'button';
+  dismiss.className = 'dismiss';
+  dismiss.textContent = 'Dismiss';
+  dismiss.addEventListener('click', () => {
+    status.replaceChildren();
+    booking.classList.remove('has-result');
+  });
+  status.replaceChildren(copy, dismiss);
+  booking.classList.add('has-result');
+});
+
+```
+
+--- hotel.svg ---
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400"><rect width="800" height="400" fill="#b8d1cb"/><circle cx="655" cy="75" r="45" fill="#f3df9d"/><path d="M0 240L180 62 345 250 510 90 800 260V400H0Z" fill="#77998e"/><path d="M0 280L215 155 400 286 610 158 800 270V400H0Z" fill="#466c62"/><rect y="325" width="800" height="75" fill="#a8b59b"/><rect x="245" y="200" width="310" height="145" rx="3" fill="#ecdac0"/><path d="M220 205L400 122 580 205Z" fill="#294c46"/><rect x="365" y="266" width="70" height="79" fill="#5d796f"/><g fill="#72948b"><rect x="270" y="225" width="58" height="43"/><rect x="472" y="225" width="58" height="43"/></g><g stroke="#f4ead9" stroke-width="3"><path d="M299 225v43m-29-21h58m173-22v43m-29-21h58"/></g></svg>
+```

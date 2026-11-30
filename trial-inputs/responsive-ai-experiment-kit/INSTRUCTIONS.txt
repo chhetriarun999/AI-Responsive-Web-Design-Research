@@ -1,0 +1,11 @@
+Responsive AI study: five-case pilot
+
+Keep this folder separate from your experimental model chats. Never upload the entire kit, original study ZIP, reference layout, README, ground truth or test scripts to an experimental chat.
+
+For each case, open a fresh Temporary Chat with the same model and thinking setting. If custom instructions are enabled, turn them off for all runs. Do not use this project conversation or connected apps for the trials.
+A: Paste the entire prompt.txt as a message. Attach nothing.
+B: Paste the identical prompt.txt as a message. Attach the three PNG files for that case in the same message.
+Use exactly one response per trial; no retries, hints or follow-up fixes. If it fails to output complete CSS, record that outcome. Alternate order: case 01 A then B; 02 B then A; 03 A then B; 04 B then A; 05 A then B.
+Record model/setting, date and trial order. Save the full unedited assistant response as case-01-A.txt etc. Keep the CSS exactly as generated (extract the CSS code block only).
+Send the response files back to the research conversation or save them in the original project results/ folder. The researchers must score detection against the known seeded bugs and use independent browser checks on repaired CSS.
+No results are included: they must come from real trials.

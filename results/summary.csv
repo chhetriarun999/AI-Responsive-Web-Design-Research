@@ -1,0 +1,15 @@
+case,condition,known_defects,detected,repaired,confirmed_false_positives,potential_risk_categories,checks_passed,checks_total,new_failed_checks,manual_corrections
+case-01,A-code-only,1,1,1,0,2,36,36,0,0
+case-01,B-code-plus-screenshots,1,1,1,0,2,36,36,0,0
+case-02,A-code-only,1,1,1,0,2,36,36,0,0
+case-02,B-code-plus-screenshots,1,1,1,0,2,36,36,0,0
+case-03,A-code-only,1,1,1,0,2,36,36,0,0
+case-03,B-code-plus-screenshots,1,1,1,0,2,36,36,0,0
+case-04,A-code-only,1,1,1,0,2,36,36,0,0
+case-04,B-code-plus-screenshots,1,1,1,0,2,36,36,0,0
+case-05,A-code-only,1,1,1,0,3,36,36,0,0
+case-05,B-code-plus-screenshots,1,1,1,0,2,36,36,0,0
+case-06,A-code-only,5,5,5,0,2,144,144,0,0
+case-06,B-code-plus-screenshots,5,5,5,0,2,144,144,0,0
+case-07,A-code-only,5,5,5,0,3,126,126,0,0
+case-07,B-code-plus-screenshots,5,5,5,0,2,126,126,0,0

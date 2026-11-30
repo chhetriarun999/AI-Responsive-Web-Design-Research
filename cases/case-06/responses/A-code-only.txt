@@ -1,0 +1,520 @@
+Worked for 23s
+1. Detected responsive layout issues
+The following findings are based on the supplied HTML, CSS, JavaScript and SVG. No browser testing or screenshots were used, so confirmed defects refer to problems identifiable directly from the source code.
+
+1. Navigation links are clipped at 390px — confirmed defect.
+
+The navigation uses a two-column grid requiring two rows to display all four links.
+
+Root cause: The final component variant applies max-height: 48px and overflow: clip, hiding part or all of the second row.
+
+Fix: Remove the height restriction and clipping so the navigation expands naturally. 
+prompt(7).txt
+
+2. Incorrect hero image aspect ratio at 390px — confirmed defect.
+
+The SVG has intrinsic dimensions of 800 × 400, giving it a 2:1 aspect ratio.
+
+At 390px, the available image width is approximately 322px, meaning its correct height is 161px.
+
+Root cause: .hero > img[width] overrides height: auto with height: clamp(200px, 58vw, 290px), forcing a height of 226.2px.
+
+Fix: Remove the conflicting height declaration and retain width: 100% and height: auto. 
+prompt(7).txt
+
+3. Room prices and Reserve room links overlap at 768px and 820px — confirmed defect.
+
+Both elements are explicitly positioned in the same grid cell.
+
+Root cause: The tablet media query assigns grid-area: 1 / 1 to both the price and reservation link.
+
+Fix: Remove the conflicting grid positioning and allow the elements to occupy separate rows at tablet widths. 
+prompt(7).txt
+
+4. Incorrect room-card column count at 820px — confirmed defect.
+
+Three room cards appear side by side when the intended layout requires two columns.
+
+Root cause: The higher-specificity #rooms .room-grid selector forces three columns between 790px and 860px.
+
+Fix: Remove this exceptional breakpoint and retain the intended responsive column rules. 
+prompt(7).txt
+
+5. Booking confirmation causes horizontal overflow — confirmed sizing defect.
+
+After submitting the booking form, JavaScript generates the following reference code:
+
+HARBOUR-20270115-2-CONFIRMATION-ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
+
+Root cause: grid-template-columns: max-content auto forces the confirmation column to accommodate its maximum content width. Additionally, white-space: nowrap prevents the reference code from wrapping.
+
+Horizontal overflow is expected at 390px and is likely at 768px and potentially 820px, depending on font measurements.
+
+Fix: Use minmax(0, 1fr) for the confirmation column, restore normal whitespace wrapping and allow long reference codes to break across lines. 
+prompt(7).txt
+
+Dismiss button may extend outside the booking section — consequence of the confirmed sizing defect.
+
+The oversized confirmation column can push the Dismiss button beyond the available container width.
+
+The JavaScript dismissal functionality itself is correctly implemented.
+
+Fix: Stack the confirmation content and Dismiss button on mobile devices while maintaining separate columns on tablets and desktops. 
+prompt(7).txt
+
+Potential form overflow near breakpoint boundaries — possible risk.
+
+The form uses 1fr grid columns, which can be affected by intrinsic minimum content sizes, particularly native date inputs.
+
+Fix: Use minmax(0, 1fr), constrain form controls to their available width and preserve the single-column mobile layout.
+
+Unnecessarily restrictive room metadata breakpoint — possible risk.
+
+The original stylesheet stacks room metadata only between 601px and 700px.
+
+Room prices and reservation links may become cramped at other narrow widths.
+
+Fix: Apply a consistent stacked metadata layout at tablet widths while preserving the desktop layout.
+
+Desktop layout at 1440px — no confirmed defect.
+
+The desktop room grid correctly displays three columns.
+
+Navigation remains visible, the hero image retains its aspect ratio, and confirmation content can wrap.
+
+The corrected stylesheet preserves the original desktop colors, spacing, typography, component styling and functionality.
+
+Expected layout after correction
+Viewport
+
+Room columns
+
+Hero image ratio
+
+Navigation
+
+Confirmation layout
+
+390px
+
+1
+
+2:1
+
+All links visible
+
+Stacked
+
+768px
+
+2
+
+2:1
+
+All links visible
+
+Two columns
+
+820px
+
+2
+
+2:1
+
+All links visible
+
+Two columns
+
+1440px
+
+3
+
+2:1
+
+All links visible
+
+Two columns
+
+2. Complete corrected style.css
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #18302e;
+  background: #f6f4ee;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Header and navigation */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 5%;
+  background: #163b38;
+  color: white;
+}
+
+.brand {
+  font-size: 1.35rem;
+  font-weight: 750;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+
+.navigation a {
+  padding: 8px 10px;
+  border-radius: 5px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.navigation a:hover {
+  background: #28524e;
+}
+
+/* Main content */
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 32px 24px;
+}
+
+/* Hero section */
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 28px;
+  padding: 28px;
+  background: #e5eae1;
+  border-radius: 16px;
+  width: 100%;
+}
+
+.hero-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.eyebrow {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: #48675d;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.08;
+  margin: 12px 0 16px;
+}
+
+.hero-copy {
+  margin: 0 0 20px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Shared buttons */
+
+.button {
+  display: inline-block;
+  background: #163b38;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Sections */
+
+.section {
+  margin-top: 36px;
+  min-width: 0;
+}
+
+h2 {
+  margin: 5px 0 15px;
+  font-size: 1.7rem;
+}
+
+/* Room cards */
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.room {
+  padding: 14px;
+  background: white;
+  border: 1px solid #dde1d9;
+  border-radius: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.room h3 {
+  margin: 10px 0 0;
+}
+
+.room p {
+  margin: 5px 0 10px;
+}
+
+.room-art {
+  height: 110px;
+  border-radius: 6px;
+}
+
+.art-a {
+  background: linear-gradient(145deg, #b2c4b5, #e4d4ad);
+}
+
+.art-b {
+  background: linear-gradient(145deg, #7b9b97, #dbe1bd);
+}
+
+.art-c {
+  background: linear-gradient(145deg, #d3b190, #98b4aa);
+}
+
+/* Room price and reservation link */
+
+.room-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.room-meta strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.room-action {
+  display: inline-block;
+  padding: 8px 10px;
+  background: #163b38;
+  color: white;
+  border-radius: 6px;
+  text-align: center;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Booking section */
+
+.booking {
+  background: #e5eae1;
+  padding: 22px;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+}
+
+form label {
+  font-weight: 600;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+input,
+select {
+  font: inherit;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  border: 1px solid #a7b9b1;
+  border-radius: 6px;
+  background: white;
+}
+
+form button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Booking confirmation */
+
+#status {
+  margin-bottom: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+#status:not(:empty) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  margin-top: 16px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #a7b9b1;
+  border-radius: 8px;
+}
+
+.confirmation-copy {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.confirmation-copy p {
+  margin: 0 0 6px;
+}
+
+.confirmation-code {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+}
+
+.dismiss {
+  font: inherit;
+  padding: 6px 9px;
+  border: 1px solid #a7b9b1;
+  border-radius: 5px;
+  background: #e5eae1;
+  cursor: pointer;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Footer */
+
+footer {
+  background: #163b38;
+  color: white;
+  padding: 22px;
+  text-align: center;
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+
+/* Tablet layout: up to 900px */
+
+@media (max-width: 900px) {
+  .room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .room-meta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .room-action {
+    justify-self: start;
+  }
+}
+
+/* Mobile layout: up to 600px */
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+    gap: 4px;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 18px;
+    width: 100%;
+  }
+
+  .hero-copy {
+    margin-top: 0;
+  }
+
+  .hero-image {
+    height: auto;
+  }
+
+  .room-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #status:not(:empty) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dismiss {
+    justify-self: start;
+  }
+}
+

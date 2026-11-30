@@ -1,0 +1,3 @@
+case,condition,model,trial_date,evaluation_date,detected_correctly,confirmed_false_positive_count,unconfirmed_risk_categories,target_repaired_all_widths,new_failed_checks,manual_corrections,passed_checks,total_checks,notes
+case-01,A-code-only,unconfirmed,unconfirmed,2026-11-30,true,0,2,true,0,0,36,36,Correct root cause; navigation and grid concerns qualified as potential
+case-01,B-code-plus-screenshots,unconfirmed,unconfirmed,2026-11-30,true,0,2,true,0,0,36,36,Correct root cause; additional visible symptom of inconsistent section widths; potential navigation and grid concerns

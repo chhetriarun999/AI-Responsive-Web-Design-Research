@@ -1,0 +1,68 @@
+{
+  "case": "06",
+  "defects": [
+    {
+      "id": "D1",
+      "check": "navigation",
+      "root_cause": "mobile .header .navigation max-height:48px and overflow:clip",
+      "observed_widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D2",
+      "check": "image_ratio",
+      "root_cause": "mobile .hero > img[width] height:clamp(200px,58vw,290px)",
+      "observed_widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D3",
+      "check": "room_actions",
+      "root_cause": "tablet #rooms .room-meta children both assigned grid-area:1 / 1",
+      "observed_widths": [
+        601,
+        680,
+        768,
+        789,
+        790,
+        820,
+        860,
+        861,
+        900
+      ]
+    },
+    {
+      "id": "D4",
+      "check": "columns",
+      "root_cause": "narrow tablet #rooms .room-grid override forces three columns",
+      "observed_widths": [
+        790,
+        820,
+        860
+      ]
+    },
+    {
+      "id": "D5",
+      "check": "confirmation_layout",
+      "root_cause": "state-specific max-content grid track and nowrap confirmation code",
+      "observed_widths": [
+        360,
+        390,
+        430,
+        600,
+        601,
+        680,
+        768
+      ]
+    }
+  ],
+  "scoring": "Count each root-cause defect once; symptom duplication does not create another defect. A repair succeeds only if the associated check passes at all 16 widths. Also report total checks passed, previously passing checks that fail after repair, confirmed false-positive root causes, and separately qualified potential risks. No manual corrections or iterative prompting. Distinguish exploratory case 06 from the five pilot cases."
+}

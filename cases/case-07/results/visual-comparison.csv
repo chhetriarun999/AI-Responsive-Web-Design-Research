@@ -1,0 +1,13 @@
+condition,capture,reference_size,repair_size,pixel_identical
+A-code-only,390px.png,"(390, 2516)","(390, 2516)",True
+A-code-only,768px.png,"(768, 1960)","(768, 1960)",True
+A-code-only,820px.png,"(820, 2023)","(820, 2023)",True
+A-code-only,1440px.png,"(1440, 1738)","(1440, 1738)",True
+A-code-only,390px-after-reveal.png,"(390, 900)","(390, 900)",True
+A-code-only,relay-frame-sheet.png,"(2400, 1020)","(2400, 1020)",True
+B-code-plus-screenshots,390px.png,"(390, 2516)","(390, 2516)",True
+B-code-plus-screenshots,768px.png,"(768, 1960)","(768, 1960)",True
+B-code-plus-screenshots,820px.png,"(820, 2023)","(820, 2023)",True
+B-code-plus-screenshots,1440px.png,"(1440, 1738)","(1440, 1738)",True
+B-code-plus-screenshots,390px-after-reveal.png,"(390, 900)","(390, 900)",True
+B-code-plus-screenshots,relay-frame-sheet.png,"(2400, 1020)","(2400, 1020)",True

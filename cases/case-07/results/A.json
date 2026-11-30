@@ -1,0 +1,315 @@
+{
+  "website": "A-code-only",
+  "passed": 126,
+  "total": 126,
+  "rows": [
+    {
+      "width": 360,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 360,
+        "ratio": 2.353055758461164,
+        "controls": true,
+        "cols": 1,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 390,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 390,
+        "ratio": 2.3530454042081947,
+        "controls": true,
+        "cols": 1,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 430,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 430,
+        "ratio": 2.3530341964815182,
+        "controls": true,
+        "cols": 1,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 600,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 600,
+        "ratio": 2.3530050196716865,
+        "controls": true,
+        "cols": 1,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 601,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 601,
+        "ratio": 2.352973758914353,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 768,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 768,
+        "ratio": 2.353015538583092,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 789,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 789,
+        "ratio": 2.353037430967478,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 790,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 790,
+        "ratio": 2.3529411764705883,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 820,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 820,
+        "ratio": 2.3529411764705883,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 860,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 860,
+        "ratio": 2.3529411764705883,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 861,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 861,
+        "ratio": 2.3529630490355564,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 900,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 900,
+        "ratio": 2.3529411764705883,
+        "controls": true,
+        "cols": 2,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 901,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 901,
+        "ratio": 2.3529619961951953,
+        "controls": true,
+        "cols": 3,
+        "frames": 9
+      },
+      "answer_overlap": false
+    },
+    {
+      "width": 1440,
+      "checks": {
+        "no_horizontal_overflow": true,
+        "board_intrinsic_ratio": true,
+        "controls_fit": true,
+        "sheet_columns": true,
+        "nine_frames": true,
+        "answer_no_overlap": true,
+        "frame_step": true,
+        "hide_answer": true,
+        "new_puzzle": true
+      },
+      "observations": {
+        "scroll": 1440,
+        "ratio": 2.352974384305977,
+        "controls": true,
+        "cols": 3,
+        "frames": 9
+      },
+      "answer_overlap": false
+    }
+  ]
+}

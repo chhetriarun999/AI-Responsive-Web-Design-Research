@@ -1,0 +1,6 @@
+CASE 06 — ADVANCED TRIAL
+
+A: In a fresh Temporary Chat, paste the entire case-06/prompt.txt; attach nothing.
+B: In another fresh Temporary Chat, paste the identical prompt and attach all five PNGs from case-06 (390px, 768px, 820px, 1440px, 390px-after-booking).
+Use the same model and reasoning settings for both. Do not provide hints, prior responses, answer keys, or run follow-up repairs. Record exact model/settings, date, full outputs and any deviations. Save the first complete response as case-06-A.txt or case-06-B.txt. Return both to the evaluator.
+The post-booking screenshot is a full-height capture cropped to the leftmost 390 CSS pixels, showing only the viewport-width portion. Other screenshots are full-page initial-state captures.

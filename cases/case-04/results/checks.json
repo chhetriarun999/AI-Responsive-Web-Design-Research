@@ -1,0 +1,202 @@
+{
+  "original": {
+    "390": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": false,
+      "columns": true,
+      "booking": true
+    },
+    "768": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1440": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "360": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": false,
+      "columns": true,
+      "booking": true
+    },
+    "430": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": false,
+      "columns": true,
+      "booking": true
+    },
+    "1024": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    }
+  },
+  "A-code-only": {
+    "390": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "768": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1440": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "360": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "430": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1024": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    }
+  },
+  "B-code-plus-screenshots": {
+    "390": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "768": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1440": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "360": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "430": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1024": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    }
+  },
+  "reference": {
+    "390": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "768": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1440": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "360": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "430": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    },
+    "1024": {
+      "overflow": true,
+      "overlap": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "booking": true
+    }
+  }
+}

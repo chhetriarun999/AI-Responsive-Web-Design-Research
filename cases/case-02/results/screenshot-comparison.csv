@@ -1,0 +1,7 @@
+condition,width,identical_to_reference
+A-code-only,390,True
+A-code-only,768,True
+A-code-only,1440,True
+B-code-plus-screenshots,390,True
+B-code-plus-screenshots,768,True
+B-code-plus-screenshots,1440,True

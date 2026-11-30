@@ -1,0 +1,10 @@
+condition,viewport,reference_size,actual_size,pixel_identical
+original,390,"(390, 2007)","(390, 1612)",False
+original,768,"(768, 1738)","(768, 1738)",True
+original,1440,"(1440, 1211)","(1440, 1211)",True
+A-code-only,390,"(390, 2007)","(390, 2007)",True
+A-code-only,768,"(768, 1738)","(768, 1738)",True
+A-code-only,1440,"(1440, 1211)","(1440, 1211)",True
+B-code-plus-screenshots,390,"(390, 2007)","(390, 2007)",True
+B-code-plus-screenshots,768,"(768, 1738)","(768, 1738)",True
+B-code-plus-screenshots,1440,"(1440, 1211)","(1440, 1211)",True

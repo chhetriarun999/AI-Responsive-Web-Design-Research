@@ -1,0 +1,368 @@
+/* ========================================
+   Global styles
+   ======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #edf0ff;
+  background: #111626;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+
+/* ========================================
+   Header and page layout
+   ======================================== */
+
+header {
+  background: #1c2338;
+  border-bottom: 1px solid #38435d;
+}
+
+.shell {
+  width: min(100% - 32px, 1080px);
+  margin-inline: auto;
+  min-width: 0;
+}
+
+header .shell {
+  padding-block: 24px;
+}
+
+.tag {
+  color: #a7b5ed;
+  font-size: .75rem;
+  letter-spacing: .12em;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin: 4px 0;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+h3 {
+  margin: 0 0 6px;
+}
+
+p {
+  margin: 8px 0;
+  color: #bfc8df;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding-block: 20px;
+}
+
+
+/* ========================================
+   Panels
+   ======================================== */
+
+.panel {
+  background: #1b2235;
+  border: 1px solid #39445e;
+  border-radius: 14px;
+  padding: 18px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  min-width: 0;
+}
+
+.panel-title > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#clock,
+#seed {
+  color: #bfc8df;
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* ========================================
+   Live simulation canvas
+   ======================================== */
+
+#board {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 800 / 340;
+  border-radius: 10px;
+  background: #101426;
+}
+
+
+/* ========================================
+   Simulation controls
+   ======================================== */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.controls > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+button,
+select {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid #697699;
+  background: #303c59;
+  color: #fff;
+  border-radius: 7px;
+  cursor: pointer;
+  min-width: 0;
+  max-width: 100%;
+}
+
+button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+button:hover {
+  background: #435377;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #b2a0ff;
+  outline-offset: 3px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.controls > label:not(.timeline) {
+  flex-wrap: wrap;
+}
+
+#play,
+#prev,
+#next,
+#new {
+  flex: 0 1 auto;
+}
+
+
+/* ========================================
+   Timeline slider
+   ======================================== */
+
+.timeline {
+  display: flex;
+  align-items: center;
+  flex: 1 1 160px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.timeline input {
+  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  accent-color: #ab9bff;
+}
+
+
+/* ========================================
+   Frame sheet
+   Default: three columns above 900px
+   ======================================== */
+
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sheet canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  border: 1px solid #45516e;
+  border-radius: 5px;
+}
+
+
+/* ========================================
+   Revealed answer
+   ======================================== */
+
+#result:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
+  padding: 14px;
+  background: #111626;
+  border-radius: 9px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.answer-copy {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#solution,
+#trace {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#hide {
+  justify-self: start;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   Footer
+   ======================================== */
+
+footer {
+  padding-block: 10px 24px;
+  font-size: .85rem;
+  color: #bfc8df;
+  overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   Tablet layout
+   601px–900px: two frame columns
+   ======================================== */
+
+@media (max-width: 900px) {
+
+  .sheet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* ========================================
+   Mobile layout
+   Up to 600px: one frame column
+   ======================================== */
+
+@media (max-width: 600px) {
+
+  .panel {
+    padding: 12px;
+  }
+
+  /* Maintain the intrinsic canvas ratio */
+
+  #board {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Allow controls to occupy multiple rows */
+
+  .controls {
+    flex-wrap: wrap;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Give the timeline its own full-width row */
+
+  .timeline {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .timeline input {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Display nine thumbnails vertically */
+
+  .sheet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Stack answer content and Hide answer button */
+
+  #result:not([hidden]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .answer-copy {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #hide {
+    justify-self: start;
+    max-width: 100%;
+  }
+
+}

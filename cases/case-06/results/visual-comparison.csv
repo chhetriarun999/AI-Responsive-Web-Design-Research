@@ -1,0 +1,11 @@
+condition,state,reference_width,reference_height,repair_width,repair_height,pixel_identical
+A-code-only,1440px,1440,1211,1440,1211,True
+A-code-only,390px-after-booking,390,2221,390,2345,False
+A-code-only,390px,390,2039,390,2135,False
+A-code-only,768px,768,1754,768,1818,False
+A-code-only,820px,820,1781,820,1845,False
+B-code-plus-screenshots,1440px,1440,1211,1440,1211,True
+B-code-plus-screenshots,390px-after-booking,390,2221,390,2249,False
+B-code-plus-screenshots,390px,390,2039,390,2039,True
+B-code-plus-screenshots,768px,768,1754,768,1754,True
+B-code-plus-screenshots,820px,820,1781,820,1781,True

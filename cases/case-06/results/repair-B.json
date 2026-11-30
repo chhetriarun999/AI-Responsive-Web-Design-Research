@@ -1,0 +1,180 @@
+{
+  "B-code-plus-screenshots": {
+    "360": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "390": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "430": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "600": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "601": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "680": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "768": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "789": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "790": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "820": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "860": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "861": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "900": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "901": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "1024": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    },
+    "1440": {
+      "overflow": true,
+      "heading_copy": true,
+      "image_ratio": true,
+      "navigation": true,
+      "columns": true,
+      "room_actions": true,
+      "confirmation_content": true,
+      "confirmation_layout": true,
+      "dismiss_function": true
+    }
+  }
+}

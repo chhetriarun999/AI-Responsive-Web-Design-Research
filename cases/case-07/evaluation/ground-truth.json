@@ -1,0 +1,64 @@
+{
+  "groups": [
+    {
+      "id": "D1",
+      "checks": [
+        "board_intrinsic_ratio"
+      ],
+      "widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D2",
+      "checks": [
+        "no_horizontal_overflow",
+        "controls_fit"
+      ],
+      "widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D3",
+      "checks": [
+        "sheet_columns"
+      ],
+      "widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D4",
+      "checks": [
+        "answer_no_overlap"
+      ],
+      "widths": [
+        360,
+        390,
+        430,
+        600
+      ]
+    },
+    {
+      "id": "D5",
+      "checks": [
+        "sheet_columns"
+      ],
+      "widths": [
+        790,
+        820,
+        860
+      ]
+    }
+  ]
+}
